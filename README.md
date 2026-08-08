@@ -85,6 +85,11 @@ type End = {
 }
 ```
 
+## `c`: Cancel
+This signals that the client or server wishes to cancel the request or response it's sending.
+
+It has no payload.
+
 # Known Limitations
 These are known limitations for the HoWS client and server.
 

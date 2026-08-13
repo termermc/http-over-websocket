@@ -255,7 +255,9 @@ export class Hows {
 					}),
 				)
 
-				reqBody?.cancel(errAborted())
+				if (reqBody != null && !reqBody.locked) {
+					reqBody.cancel(errAborted())
+				}
 				resBodyControl?.error(errAborted())
 				resProm?.reject(errAborted())
 			})

@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/coder/websocket"
-	"github.com/termermc/http-over-websocket/hows-go"
+	"pkg.termer.net/hows"
 )
 
 func main() {

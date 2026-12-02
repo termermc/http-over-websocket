@@ -2,12 +2,12 @@
 
 This is the Go implementation of [HTTP-over-WebSocket](https://github.com/termermc/http-over-websocket) (HoWS).
 
-It currently implements an `http.Handler` wrapper that can be mounted anywhere
+It currently implements an `http.Handler` wrapper that can be mounted anywhere.
 
 Get it:
 
 ```bash
-go get github.com/termermc/http-over-websocket/hows-go
+go get pkg.termer.net/hows
 ```
 
 Use it:
@@ -18,7 +18,7 @@ package main
 import (
 	"net/http"
 
-	"github.com/termermc/http-over-websocket/hows-go"
+	"pkg.termer.net/hows"
 )
 
 func main() {

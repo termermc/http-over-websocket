@@ -1,4 +1,4 @@
-module github.com/termermc/http-over-websocket/hows-go
+module pkg.termer.net/hows
 
 go 1.26.5
 
